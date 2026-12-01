@@ -2,6 +2,12 @@ import numpy as np
 import pandas as pd 
 from girth import twopl_mml, ability_eap
 import logging
+import os
+
+try:
+    os.makedirs("logs/")
+except FileExistsError:
+    pass
 
 #configuração de logs
 logging.basicConfig(filename="logs/SysLog.log",filemode="w",format="%(asctime)s - %(levelname)s - %(message)s", level=logging.DEBUG)
