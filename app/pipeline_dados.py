@@ -295,7 +295,7 @@ def associar_matriculas(df_escolas: pd.DataFrame, df_matriculas: pd.DataFrame):
 
 def exportar_csv(df_calc:pd.DataFrame, df_resultado:pd.DataFrame, df_parametros:pd.DataFrame, output: str):
     print("Exportando...")
-    df_calc.to_csv(f'{output}/respostas.csv',index=False)
+    df_calc.to_csv(f'{output}/filtrado.csv',index=False)
     df_resultado.to_csv(f'{output}/resultado.csv',index=False)
     df_parametros.to_csv(f'{output}/parametros.csv',index=False)
     logging.info("Processamento completo concluido com sucesso")
